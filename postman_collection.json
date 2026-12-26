@@ -1,0 +1,49 @@
+{
+  "info": {
+    "name": "Campus Event API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create an event",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/events",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"TechFest\",\"date\":\"2027-01-15\"}"
+        }
+      }
+    },
+    {
+      "name": "Register for an event",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/events/1/register",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"student\":\"Ronak\"}"
+        }
+      }
+    },
+    {
+      "name": "List all events",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/events"
+      }
+    }
+  ]
+}
